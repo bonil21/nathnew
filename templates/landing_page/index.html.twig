@@ -1,0 +1,132 @@
+{% extends 'base.html.twig' %}
+
+{% block title %}GreenBites - Fresh Organic Vegetables{% endblock %}
+
+{% block body %}
+
+<div class="homepage">
+    <!-- HERO SECTION -->
+    <section class="hero">
+        <div class="hero-content">
+            <div class="hero-image">
+                <!-- Replace with actual image or illustration -->
+                <img src="/build/images/veggie-box.png" alt="Fresh Vegetables in Box" style="max-width:400px;">
+            </div>
+            <h1 class="hero-title">Fresh Organic Vegetables</h1>
+            <p class="hero-subtitle">100% From Trusted Farms — Save up to 50% on your first order!</p>
+            <div class="hero-buttons">
+                <a href="/shop" class="btn btn-primary">Shop Now</a>
+                <a href="/plans" class="btn btn-outline">View Subscription Plans</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- FEATURE BOXES SECTION -->
+    <section class="features">
+        <div class="features-grid">
+            <div class="feature-box feature-green">
+                <span class="feature-icon">🧑‍🌾</span>
+                <h3>Pesticide-Free</h3>
+                <p>100% organic cultivation</p>
+            </div>
+            <div class="feature-box feature-red">
+                <span class="feature-icon">🚚</span>
+                <h3>Farm Direct</h3>
+                <p>Delivered fresh daily</p>
+            </div>
+            <div class="feature-box feature-earth">
+                <span class="feature-icon">🌍</span>
+                <h3>Sustainable</h3>
+                <p>Eco-friendly practices</p>
+            </div>
+            <div class="feature-box feature-brown">
+                <span class="feature-icon">🤝</span>
+                <h3>Local Support</h3>
+                <p>Supporting local farmers</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- SUBSCRIPTION PLANS SECTION -->
+    <section class="plans-section">
+        <h2 class="section-title">Subscription Plans</h2>
+        <div class="plans-grid">
+            <div class="plan-card">
+                <h3>Basic Weekly Plan</h3>
+                <p>₱29.99 / Weekly<br>5 meals</p>
+                <p>Perfect for singles or couples who want to eat fresh every week.</p>
+                <a href="/subscribe/basic-weekly" class="btn btn-primary">Subscribe Now</a>
+            </div>
+            <div class="plan-card">
+                <h3>Premium Weekly Plan</h3>
+                <p>₱49.99 / Weekly<br>10 meals</p>
+                <p>Double the freshness for busy lifestyles and healthy eating.</p>
+                <a href="/subscribe/premium-weekly" class="btn btn-primary">Subscribe Now</a>
+            </div>
+            <div class="plan-card">
+                <h3>Family Monthly Plan</h3>
+                <p>₱159.99 / Monthly<br>40 meals</p>
+                <p>Ideal for families who want organic meals all month long.</p>
+                <a href="/subscribe/family-monthly" class="btn btn-primary">Subscribe Now</a>
+            </div>
+            <div class="plan-card">
+                <h3>Premium Monthly Plan</h3>
+                <p>₱199.99 / Monthly<br>60 meals</p>
+                <p>Maximum value and convenience for large families or groups.</p>
+                <a href="/subscribe/premium-monthly" class="btn btn-primary">Subscribe Now</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- HIGHLIGHT SECTION -->
+    <section class="highlight-section">
+        <div class="highlight-bg">
+            <img src="/build/images/veggies-bg.jpg" alt="Assorted Vegetables" style="width:100%;height:100%;object-fit:cover;">
+        </div>
+        <div class="highlight-content">
+            <h2>100% Organic Vegetables Always Fresh</h2>
+            <p>Our farm-fresh vegetables are hand-picked daily and delivered within hours of harvest. We work exclusively with certified organic farms that follow sustainable practices.</p>
+            <a href="/products" class="btn btn-primary">View All Products</a>
+        </div>
+    </section>
+
+    <!-- FOOTER SECTION -->
+    <footer class="footer">
+        <div class="footer-columns">
+            <div class="footer-col">
+                <h4>Explore</h4>
+                <ul>
+                    <li><a href="/">Home</a></li>
+                    <li><a href="/shop">Shop</a></li>
+                    <li><a href="/about">About Us</a></li>
+                    <li><a href="/plans">Subscription Plans</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Support</h4>
+                <ul>
+                    <li><a href="/delivery">Delivery Options</a></li>
+                    <li><a href="/shipping">Shipping Rates</a></li>
+                    <li><a href="/tracking">Order Tracking</a></li>
+                    <li><a href="/returns">Returns Policy</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Contact</h4>
+                <ul>
+                    <li>Phone: 0912-345-6789</li>
+                    <li>Email: support@greenbites.com</li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <span class="footer-tagline">Fresh, healthy meals delivered to your door. Eat clean, feel great.</span>
+            <ul class="footer-links">
+                <li><a href="/privacy">Privacy Policy</a></li>
+                <li><a href="/terms">Terms of Service</a></li>
+                <li><a href="/contact">Contact Us</a></li>
+            </ul>
+        </div>
+    </footer>
+</div>
+{% endblock %}
